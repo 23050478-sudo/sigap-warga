@@ -1,0 +1,464 @@
+O:23:"PHPStan\Cache\CacheItem":2:{s:11:"variableKey";s:83:"v2-b2b85bb19b55dffa3097638e3828566fb30d00dadd1c09e9a554666302a09bb7-8.4.28-6.75.0.6";s:4:"data";a:22:{s:13:"locatedSource";a:2:{s:5:"class";s:60:"PHPStan\BetterReflection\SourceLocator\Located\LocatedSource";s:4:"data";a:2:{s:4:"name";s:13:"Dompdf\Dompdf";s:8:"filename";s:109:"C:/Users/SER5 MAX/Documents/sigap-warga-main/sigap-warga-main/vendor/composer/../dompdf/dompdf/src/Dompdf.php";}}s:9:"namespace";s:6:"Dompdf";s:4:"name";s:13:"Dompdf\Dompdf";s:9:"shortName";s:6:"Dompdf";s:11:"isInterface";b:0;s:7:"isTrait";b:0;s:6:"isEnum";b:0;s:12:"isBackedEnum";b:0;s:9:"modifiers";i:0;s:10:"docComment";s:2538:"/**
+ * Dompdf - PHP5 HTML to PDF renderer
+ *
+ * Dompdf loads HTML and does its best to render it as a PDF.  It gets its
+ * name from the new DomDocument PHP5 extension.  Source HTML is first
+ * parsed by a DomDocument object.  Dompdf takes the resulting DOM tree and
+ * attaches a {@link Frame} object to each node.  {@link Frame} objects store
+ * positioning and layout information and each has a reference to a {@link
+ * Style} object.
+ *
+ * Style information is loaded and parsed (see {@link Stylesheet}) and is
+ * applied to the frames in the tree by using XPath.  CSS selectors are
+ * converted into XPath queries, and the computed {@link Style} objects are
+ * applied to the {@link Frame}s.
+ *
+ * {@link Frame}s are then decorated (in the design pattern sense of the
+ * word) based on their CSS display property ({@link
+ * http://www.w3.org/TR/CSS21/visuren.html#propdef-display}).
+ * Frame_Decorators augment the basic {@link Frame} class by adding
+ * additional properties and methods specific to the particular type of
+ * {@link Frame}.  For example, in the CSS layout model, block frames
+ * (display: block;) contain line boxes that are usually filled with text or
+ * other inline frames.  The Block therefore adds a $lines
+ * property as well as methods to add {@link Frame}s to lines and to add
+ * additional lines.  {@link Frame}s also are attached to specific
+ * AbstractPositioner and {@link AbstractFrameReflower} objects that contain the
+ * positioining and layout algorithm for a specific type of frame,
+ * respectively.  This is an application of the Strategy pattern.
+ *
+ * Layout, or reflow, proceeds recursively (post-order) starting at the root
+ * of the document.  Space constraints (containing block width & height) are
+ * pushed down, and resolved positions and sizes bubble up.  Thus, every
+ * {@link Frame} in the document tree is traversed once (except for tables
+ * which use a two-pass layout algorithm).  If you are interested in the
+ * details, see the reflow() method of the Reflower classes.
+ *
+ * Rendering is relatively straightforward once layout is complete. {@link
+ * Frame}s are rendered using an adapted {@link Cpdf} class, originally
+ * written by Wayne Munro, http://www.ros.co.nz/pdf/.  (Some performance
+ * related changes have been made to the original {@link Cpdf} class, and
+ * the {@link Dompdf\Adapter\CPDF} class provides a simple, stateless interface to
+ * PDF generation.)  PDFLib support has now also been added, via the {@link
+ * Dompdf\Adapter\PDFLib}.
+ *
+ *
+ * @package dompdf
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:67;s:7:"endLine";i:1547;s:11:"startColumn";i:1;s:9:"endColumn";i:1;s:15:"parentClassName";N;s:20:"implementsClassNames";a:0:{}s:15:"traitClassNames";a:0:{}s:18:"immediateConstants";a:0:{}s:19:"immediateProperties";a:24:{s:7:"version";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:7:"version";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:8:"'dompdf'";s:10:"attributes";a:6:{s:9:"startLine";i:74;s:7:"endLine";i:74;s:13:"startTokenPos";i:74;s:12:"startFilePos";i:3053;s:11:"endTokenPos";i:74;s:10:"endFilePos";i:3060;}}s:10:"docComment";s:54:"/**
+ * Version string for dompdf
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:74;s:7:"endLine";i:74;s:11:"startColumn";i:5;s:9:"endColumn";i:32;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:3:"dom";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:3:"dom";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:76:"/**
+ * DomDocument representing the HTML document
+ *
+ * @var DOMDocument
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:81;s:7:"endLine";i:81;s:11:"startColumn";i:5;s:9:"endColumn";i:17;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:4:"tree";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:4:"tree";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:67:"/**
+ * FrameTree derived from the DOM tree
+ *
+ * @var FrameTree
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:88;s:7:"endLine";i:88;s:11:"startColumn";i:5;s:9:"endColumn";i:18;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:3:"css";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:3:"css";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:60:"/**
+ * Stylesheet for the document
+ *
+ * @var Stylesheet
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:95;s:7:"endLine";i:95;s:11:"startColumn";i:5;s:9:"endColumn";i:17;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:6:"canvas";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:6:"canvas";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:48:"/**
+ * Actual PDF renderer
+ *
+ * @var Canvas
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:102;s:7:"endLine";i:102;s:11:"startColumn";i:5;s:9:"endColumn";i:20;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:9:"paperSize";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:9:"paperSize";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:87:"/**
+ * Desired paper size ('letter', 'legal', 'A4', etc.)
+ *
+ * @var string|float[]
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:109;s:7:"endLine";i:109;s:11:"startColumn";i:5;s:9:"endColumn";i:23;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:16:"paperOrientation";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:16:"paperOrientation";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:10:""portrait"";s:10:"attributes";a:6:{s:9:"startLine";i:116;s:7:"endLine";i:116;s:13:"startTokenPos";i:120;s:12:"startFilePos";i:3739;s:11:"endTokenPos";i:120;s:10:"endFilePos";i:3748;}}s:10:"docComment";s:74:"/**
+ * Paper orientation ('portrait' or 'landscape')
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:116;s:7:"endLine";i:116;s:11:"startColumn";i:5;s:9:"endColumn";i:43;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:9:"callbacks";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:9:"callbacks";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:2:"[]";s:10:"attributes";a:6:{s:9:"startLine";i:123;s:7:"endLine";i:123;s:13:"startTokenPos";i:131;s:12:"startFilePos";i:3863;s:11:"endTokenPos";i:132;s:10:"endFilePos";i:3864;}}s:10:"docComment";s:65:"/**
+ * Callbacks on new page and new element
+ *
+ * @var array
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:123;s:7:"endLine";i:123;s:11:"startColumn";i:5;s:9:"endColumn";i:28;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:7:"cacheId";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:7:"cacheId";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:60:"/**
+ * Experimental caching capability
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:130;s:7:"endLine";i:130;s:11:"startColumn";i:5;s:9:"endColumn";i:21;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:8:"baseHost";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:8:"baseHost";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:2:"""";s:10:"attributes";a:6:{s:9:"startLine";i:138;s:7:"endLine";i:138;s:13:"startTokenPos";i:150;s:12:"startFilePos";i:4095;s:11:"endTokenPos";i:150;s:10:"endFilePos";i:4096;}}s:10:"docComment";s:74:"/**
+ * Base hostname
+ *
+ * Used for relative paths/urls
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:138;s:7:"endLine";i:138;s:11:"startColumn";i:5;s:9:"endColumn";i:27;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:8:"basePath";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:8:"basePath";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:2:"""";s:10:"attributes";a:6:{s:9:"startLine";i:146;s:7:"endLine";i:146;s:13:"startTokenPos";i:161;s:12:"startFilePos";i:4228;s:11:"endTokenPos";i:161;s:10:"endFilePos";i:4229;}}s:10:"docComment";s:79:"/**
+ * Absolute base path
+ *
+ * Used for relative paths/urls
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:146;s:7:"endLine";i:146;s:11:"startColumn";i:5;s:9:"endColumn";i:27;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:8:"protocol";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:8:"protocol";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:2:"""";s:10:"attributes";a:6:{s:9:"startLine";i:153;s:7:"endLine";i:153;s:13:"startTokenPos";i:172;s:12:"startFilePos";i:4360;s:11:"endTokenPos";i:172;s:10:"endFilePos";i:4361;}}s:10:"docComment";s:82:"/**
+ * Protocol used to request file (file://, http://, etc)
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:153;s:7:"endLine";i:153;s:11:"startColumn";i:5;s:9:"endColumn";i:27;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:12:"systemLocale";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:12:"systemLocale";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:4:"null";s:10:"attributes";a:6:{s:9:"startLine";i:160;s:7:"endLine";i:160;s:13:"startTokenPos";i:183;s:12:"startFilePos";i:4462;s:11:"endTokenPos";i:183;s:10:"endFilePos";i:4465;}}s:10:"docComment";s:48:"/**
+ * The system's locale
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:160;s:7:"endLine";i:160;s:11:"startColumn";i:5;s:9:"endColumn";i:33;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:16:"mbstringEncoding";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:16:"mbstringEncoding";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:4:"null";s:10:"attributes";a:6:{s:9:"startLine";i:167;s:7:"endLine";i:167;s:13:"startTokenPos";i:194;s:12:"startFilePos";i:4590;s:11:"endTokenPos";i:194;s:10:"endFilePos";i:4593;}}s:10:"docComment";s:68:"/**
+ * The system's mbstring internal encoding
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:167;s:7:"endLine";i:167;s:11:"startColumn";i:5;s:9:"endColumn";i:37;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:7:"pcreJit";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:7:"pcreJit";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:4:"null";s:10:"attributes";a:6:{s:9:"startLine";i:174;s:7:"endLine";i:174;s:13:"startTokenPos";i:205;s:12:"startFilePos";i:4705;s:11:"endTokenPos";i:205;s:10:"endFilePos";i:4708;}}s:10:"docComment";s:64:"/**
+ * The system's PCRE JIT configuration
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:174;s:7:"endLine";i:174;s:11:"startColumn";i:5;s:9:"endColumn";i:28;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:11:"defaultView";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:11:"defaultView";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:5:""Fit"";s:10:"attributes";a:6:{s:9:"startLine";i:181;s:7:"endLine";i:181;s:13:"startTokenPos";i:216;s:12:"startFilePos";i:4830;s:11:"endTokenPos";i:216;s:10:"endFilePos";i:4834;}}s:10:"docComment";s:70:"/**
+ * The default view of the PDF in the viewer
+ *
+ * @var string
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:181;s:7:"endLine";i:181;s:11:"startColumn";i:5;s:9:"endColumn";i:33;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:18:"defaultViewOptions";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:18:"defaultViewOptions";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:2:"[]";s:10:"attributes";a:6:{s:9:"startLine";i:188;s:7:"endLine";i:188;s:13:"startTokenPos";i:227;s:12:"startFilePos";i:4970;s:11:"endTokenPos";i:228;s:10:"endFilePos";i:4971;}}s:10:"docComment";s:77:"/**
+ * The default view options of the PDF in the viewer
+ *
+ * @var array
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:188;s:7:"endLine";i:188;s:11:"startColumn";i:5;s:9:"endColumn";i:37;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:10:"quirksmode";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:10:"quirksmode";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:5:"false";s:10:"attributes";a:6:{s:9:"startLine";i:195;s:7:"endLine";i:195;s:13:"startTokenPos";i:239;s:12:"startFilePos";i:5111;s:11:"endTokenPos";i:239;s:10:"endFilePos";i:5115;}}s:10:"docComment";s:89:"/**
+ * Tells whether the DOM document is in quirksmode (experimental)
+ *
+ * @var bool
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:195;s:7:"endLine";i:195;s:11:"startColumn";i:5;s:9:"endColumn";i:32;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:26:"allowedLocalFileExtensions";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:26:"allowedLocalFileExtensions";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:15:"["htm", "html"]";s:10:"attributes";a:6:{s:9:"startLine";i:204;s:7:"endLine";i:204;s:13:"startTokenPos";i:250;s:12:"startFilePos";i:5301;s:11:"endTokenPos";i:255;s:10:"endFilePos";i:5315;}}s:10:"docComment";s:117:"/**
+ * Local file extension whitelist
+ *
+ * File extensions supported by dompdf for local files.
+ *
+ * @var array
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:204;s:7:"endLine";i:204;s:11:"startColumn";i:5;s:9:"endColumn";i:58;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:8:"messages";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:8:"messages";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:2:"[]";s:10:"attributes";a:6:{s:9:"startLine";i:209;s:7:"endLine";i:209;s:13:"startTokenPos";i:266;s:12:"startFilePos";i:5377;s:11:"endTokenPos";i:267;s:10:"endFilePos";i:5378;}}s:10:"docComment";s:21:"/**
+ * @var array
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:209;s:7:"endLine";i:209;s:11:"startColumn";i:5;s:9:"endColumn";i:27;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:7:"options";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:7:"options";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:23:"/**
+ * @var Options
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:214;s:7:"endLine";i:214;s:11:"startColumn";i:5;s:9:"endColumn";i:21;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:11:"fontMetrics";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:11:"fontMetrics";s:9:"modifiers";i:4;s:4:"type";N;s:7:"default";N;s:10:"docComment";s:27:"/**
+ * @var FontMetrics
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:219;s:7:"endLine";i:219;s:11:"startColumn";i:5;s:9:"endColumn";i:25;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:12:"native_fonts";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:12:"native_fonts";s:9:"modifiers";i:17;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:236:"["courier", "courier-bold", "courier-oblique", "courier-boldoblique", "helvetica", "helvetica-bold", "helvetica-oblique", "helvetica-boldoblique", "times-roman", "times-bold", "times-italic", "times-bolditalic", "symbol", "zapfdinbats"]";s:10:"attributes";a:6:{s:9:"startLine";i:227;s:7:"endLine";i:232;s:13:"startTokenPos";i:294;s:12:"startFilePos";i:5636;s:11:"endTokenPos";i:337;s:10:"endFilePos";i:5909;}}s:10:"docComment";s:69:"/**
+ * The list of built-in fonts
+ *
+ * @var array
+ * @deprecated
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:227;s:7:"endLine";i:232;s:11:"startColumn";i:5;s:9:"endColumn";i:6;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}s:11:"nativeFonts";a:16:{s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:4:"name";s:11:"nativeFonts";s:9:"modifiers";i:17;s:4:"type";N;s:7:"default";a:2:{s:4:"code";s:236:"["courier", "courier-bold", "courier-oblique", "courier-boldoblique", "helvetica", "helvetica-bold", "helvetica-oblique", "helvetica-boldoblique", "times-roman", "times-bold", "times-italic", "times-bolditalic", "symbol", "zapfdinbats"]";s:10:"attributes";a:6:{s:9:"startLine";i:239;s:7:"endLine";i:244;s:13:"startTokenPos";i:350;s:12:"startFilePos";i:6021;s:11:"endTokenPos";i:393;s:10:"endFilePos";i:6294;}}s:10:"docComment";s:54:"/**
+ * The list of built-in fonts
+ *
+ * @var array
+ */";s:10:"attributes";a:0:{}s:9:"startLine";i:239;s:7:"endLine";i:244;s:11:"startColumn";i:5;s:9:"endColumn";i:6;s:10:"isPromoted";b:0;s:21:"declaredAtCompileTime";b:1;s:16:"immediateVirtual";b:0;s:14:"immediateHooks";a:0:{}}}s:16:"immediateMethods";a:71:{s:11:"__construct";a:20:{s:4:"name";s:11:"__construct";s:10:"parameters";a:1:{s:7:"options";a:14:{s:4:"name";s:7:"options";s:7:"default";a:2:{s:4:"code";s:4:"null";s:10:"attributes";a:6:{s:9:"startLine";i:251;s:7:"endLine";i:251;s:13:"startTokenPos";i:408;s:12:"startFilePos";i:6431;s:11:"endTokenPos";i:408;s:10:"endFilePos";i:6434;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:251;s:7:"endLine";i:251;s:11:"startColumn";i:33;s:9:"endColumn";i:47;s:14:"parameterIndex";i:0;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:69:"/**
+ * Class constructor
+ *
+ * @param Options|array|null $options
+ */";s:9:"startLine";i:251;s:7:"endLine";i:279;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:12:"setPhpConfig";a:20:{s:4:"name";s:12:"setPhpConfig";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:141:"/**
+ * Save the system's existing locale, PCRE JIT, and MBString encoding
+ * configuration and configure the system for Dompdf processing
+ */";s:9:"startLine";i:285;s:7:"endLine";i:299;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:4;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:16:"restorePhpConfig";a:20:{s:4:"name";s:16:"restorePhpConfig";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:52:"/**
+ * Restore the system's locale configuration
+ */";s:9:"startLine";i:304;s:7:"endLine";i:322;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:4;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"load_html_file";a:20:{s:4:"name";s:14:"load_html_file";s:10:"parameters";a:1:{s:4:"file";a:14:{s:4:"name";s:4:"file";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:328;s:7:"endLine";i:328;s:11:"startColumn";i:36;s:9:"endColumn";i:40;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:38:"/**
+ * @param $file
+ * @deprecated
+ */";s:9:"startLine";i:328;s:7:"endLine";i:331;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:12:"loadHtmlFile";a:20:{s:4:"name";s:12:"loadHtmlFile";s:10:"parameters";a:2:{s:4:"file";a:14:{s:4:"name";s:4:"file";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:345;s:7:"endLine";i:345;s:11:"startColumn";i:34;s:9:"endColumn";i:38;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:8:"encoding";a:14:{s:4:"name";s:8:"encoding";s:7:"default";a:2:{s:4:"code";s:4:"null";s:10:"attributes";a:6:{s:9:"startLine";i:345;s:7:"endLine";i:345;s:13:"startTokenPos";i:963;s:12:"startFilePos";i:9405;s:11:"endTokenPos";i:963;s:10:"endFilePos";i:9408;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:345;s:7:"endLine";i:345;s:11:"startColumn";i:41;s:9:"endColumn";i:56;s:14:"parameterIndex";i:1;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:394:"/**
+ * Loads an HTML file.
+ *
+ * If no encoding is given or set via `Content-Type` header, the document
+ * encoding specified via `<meta>` tag is used. An existing Unicode BOM
+ * always takes precedence.
+ *
+ * Parse errors are stored in the global array `$_dompdf_warnings`.
+ *
+ * @param string      $file     A filename or URL to load.
+ * @param string|null $encoding Encoding of the file.
+ */";s:9:"startLine";i:345;s:7:"endLine";i:392;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:9:"load_html";a:20:{s:4:"name";s:9:"load_html";s:10:"parameters";a:2:{s:3:"str";a:14:{s:4:"name";s:3:"str";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:399;s:7:"endLine";i:399;s:11:"startColumn";i:31;s:9:"endColumn";i:34;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:8:"encoding";a:14:{s:4:"name";s:8:"encoding";s:7:"default";a:2:{s:4:"code";s:4:"null";s:10:"attributes";a:6:{s:9:"startLine";i:399;s:7:"endLine";i:399;s:13:"startTokenPos";i:1397;s:12:"startFilePos";i:11487;s:11:"endTokenPos";i:1397;s:10:"endFilePos";i:11490;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:399;s:7:"endLine";i:399;s:11:"startColumn";i:37;s:9:"endColumn";i:52;s:14:"parameterIndex";i:1;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:71:"/**
+ * @param string $str
+ * @param string $encoding
+ * @deprecated
+ */";s:9:"startLine";i:399;s:7:"endLine";i:402;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:7:"loadDOM";a:20:{s:4:"name";s:7:"loadDOM";s:10:"parameters";a:2:{s:3:"doc";a:14:{s:4:"name";s:3:"doc";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:408;s:7:"endLine";i:408;s:11:"startColumn";i:29;s:9:"endColumn";i:32;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:10:"quirksmode";a:14:{s:4:"name";s:10:"quirksmode";s:7:"default";a:2:{s:4:"code";s:5:"false";s:10:"attributes";a:6:{s:9:"startLine";i:408;s:7:"endLine";i:408;s:13:"startTokenPos";i:1430;s:12:"startFilePos";i:11681;s:11:"endTokenPos";i:1430;s:10:"endFilePos";i:11685;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:408;s:7:"endLine";i:408;s:11:"startColumn";i:35;s:9:"endColumn";i:53;s:14:"parameterIndex";i:1;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:68:"/**
+ * @param DOMDocument $doc
+ * @param bool        $quirksmode
+ */";s:9:"startLine";i:408;s:7:"endLine";i:423;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:8:"loadHtml";a:20:{s:4:"name";s:8:"loadHtml";s:10:"parameters";a:2:{s:3:"str";a:14:{s:4:"name";s:3:"str";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:436;s:7:"endLine";i:436;s:11:"startColumn";i:30;s:9:"endColumn";i:33;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:8:"encoding";a:14:{s:4:"name";s:8:"encoding";s:7:"default";a:2:{s:4:"code";s:4:"null";s:10:"attributes";a:6:{s:9:"startLine";i:436;s:7:"endLine";i:436;s:13:"startTokenPos";i:1563;s:12:"startFilePos";i:12644;s:11:"endTokenPos";i:1563;s:10:"endFilePos";i:12647;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:436;s:7:"endLine";i:436;s:11:"startColumn";i:36;s:9:"endColumn";i:51;s:14:"parameterIndex";i:1;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:369:"/**
+ * Loads an HTML document from a string.
+ *
+ * If no encoding is given, the document encoding specified via `<meta>`
+ * tag is used. An existing Unicode BOM always takes precedence.
+ *
+ * Parse errors are stored in the global array `$_dompdf_warnings`.
+ *
+ * @param string      $str      The HTML to load.
+ * @param string|null $encoding Encoding of the string.
+ */";s:9:"startLine";i:436;s:7:"endLine";i:531;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:17:"remove_text_nodes";a:20:{s:4:"name";s:17:"remove_text_nodes";s:10:"parameters";a:1:{s:4:"node";a:14:{s:4:"name";s:4:"node";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:7:"DOMNode";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:537;s:7:"endLine";i:537;s:11:"startColumn";i:46;s:9:"endColumn";i:58;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:46:"/**
+ * @param DOMNode $node
+ * @deprecated
+ */";s:9:"startLine";i:537;s:7:"endLine";i:540;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:17;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:15:"removeTextNodes";a:20:{s:4:"name";s:15:"removeTextNodes";s:10:"parameters";a:1:{s:4:"node";a:14:{s:4:"name";s:4:"node";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:7:"DOMNode";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:545;s:7:"endLine";i:545;s:11:"startColumn";i:44;s:9:"endColumn";i:56;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:31:"/**
+ * @param DOMNode $node
+ */";s:9:"startLine";i:545;s:7:"endLine";i:558;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:17;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"processHtml";a:20:{s:4:"name";s:11:"processHtml";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:105:"/**
+ * Builds the {@link FrameTree}, loads any CSS and applies the styles to
+ * the {@link FrameTree}
+ */";s:9:"startLine";i:564;s:7:"endLine";i:666;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:4;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"enable_caching";a:20:{s:4:"name";s:14:"enable_caching";s:10:"parameters";a:1:{s:7:"cacheId";a:14:{s:4:"name";s:7:"cacheId";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:672;s:7:"endLine";i:672;s:11:"startColumn";i:36;s:9:"endColumn";i:43;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:48:"/**
+ * @param string $cacheId
+ * @deprecated
+ */";s:9:"startLine";i:672;s:7:"endLine";i:675;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:13:"enableCaching";a:20:{s:4:"name";s:13:"enableCaching";s:10:"parameters";a:1:{s:7:"cacheId";a:14:{s:4:"name";s:7:"cacheId";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:682;s:7:"endLine";i:682;s:11:"startColumn";i:35;s:9:"endColumn";i:42;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:78:"/**
+ * Enable experimental caching capability
+ *
+ * @param string $cacheId
+ */";s:9:"startLine";i:682;s:7:"endLine";i:685;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:18:"parse_default_view";a:20:{s:4:"name";s:18:"parse_default_view";s:10:"parameters";a:1:{s:5:"value";a:14:{s:4:"name";s:5:"value";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:692;s:7:"endLine";i:692;s:11:"startColumn";i:40;s:9:"endColumn";i:45;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:62:"/**
+ * @param string $value
+ * @return bool
+ * @deprecated
+ */";s:9:"startLine";i:692;s:7:"endLine";i:695;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:16:"parseDefaultView";a:20:{s:4:"name";s:16:"parseDefaultView";s:10:"parameters";a:1:{s:5:"value";a:14:{s:4:"name";s:5:"value";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:701;s:7:"endLine";i:701;s:11:"startColumn";i:38;s:9:"endColumn";i:43;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:47:"/**
+ * @param string $value
+ * @return bool
+ */";s:9:"startLine";i:701;s:7:"endLine";i:714;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:6:"render";a:20:{s:4:"name";s:6:"render";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:34:"/**
+ * Renders the HTML to PDF
+ */";s:9:"startLine";i:719;s:7:"endLine";i:852;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:8:"writeLog";a:20:{s:4:"name";s:8:"writeLog";s:10:"parameters";a:2:{s:13:"logOutputFile";a:14:{s:4:"name";s:13:"logOutputFile";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:860;s:7:"endLine";i:860;s:11:"startColumn";i:31;s:9:"endColumn";i:51;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:9:"startTime";a:14:{s:4:"name";s:9:"startTime";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:5:"float";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:860;s:7:"endLine";i:860;s:11:"startColumn";i:54;s:9:"endColumn";i:69;s:14:"parameterIndex";i:1;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:4:"void";s:12:"isIdentifier";b:1;}}s:10:"attributes";a:0:{}s:10:"docComment";s:113:"/**
+ * Writes the output buffer in the log file
+ *
+ * @param string $logOutputFile
+ * @param float $startTime
+ */";s:9:"startLine";i:860;s:7:"endLine";i:878;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:4;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:8:"add_info";a:20:{s:4:"name";s:8:"add_info";s:10:"parameters";a:2:{s:5:"label";a:14:{s:4:"name";s:5:"label";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:885;s:7:"endLine";i:885;s:11:"startColumn";i:30;s:9:"endColumn";i:35;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:5:"value";a:14:{s:4:"name";s:5:"value";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:885;s:7:"endLine";i:885;s:11:"startColumn";i:38;s:9:"endColumn";i:43;s:14:"parameterIndex";i:1;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:77:"/**
+ * Add meta information to the PDF after rendering.
+ *
+ * @deprecated
+ */";s:9:"startLine";i:885;s:7:"endLine";i:888;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:7:"addInfo";a:20:{s:4:"name";s:7:"addInfo";s:10:"parameters";a:2:{s:5:"label";a:14:{s:4:"name";s:5:"label";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:896;s:7:"endLine";i:896;s:11:"startColumn";i:29;s:9:"endColumn";i:41;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:5:"value";a:14:{s:4:"name";s:5:"value";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:896;s:7:"endLine";i:896;s:11:"startColumn";i:44;s:9:"endColumn";i:56;s:14:"parameterIndex";i:1;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:4:"void";s:12:"isIdentifier";b:1;}}s:10:"attributes";a:0:{}s:10:"docComment";s:171:"/**
+ * Add meta information to the PDF after rendering.
+ *
+ * @param string $label Label of the value (Creator, Producer, etc.)
+ * @param string $value The text to set
+ */";s:9:"startLine";i:896;s:7:"endLine";i:899;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:6:"stream";a:20:{s:4:"name";s:6:"stream";s:10:"parameters";a:2:{s:8:"filename";a:14:{s:4:"name";s:8:"filename";s:7:"default";a:2:{s:4:"code";s:14:""document.pdf"";s:10:"attributes";a:6:{s:9:"startLine";i:917;s:7:"endLine";i:917;s:13:"startTokenPos";i:4548;s:12:"startFilePos";i:30049;s:11:"endTokenPos";i:4548;s:10:"endFilePos";i:30062;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:917;s:7:"endLine";i:917;s:11:"startColumn";i:28;s:9:"endColumn";i:53;s:14:"parameterIndex";i:0;s:10:"isOptional";b:1;}s:7:"options";a:14:{s:4:"name";s:7:"options";s:7:"default";a:2:{s:4:"code";s:2:"[]";s:10:"attributes";a:6:{s:9:"startLine";i:917;s:7:"endLine";i:917;s:13:"startTokenPos";i:4555;s:12:"startFilePos";i:30076;s:11:"endTokenPos";i:4556;s:10:"endFilePos";i:30077;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:917;s:7:"endLine";i:917;s:11:"startColumn";i:56;s:9:"endColumn";i:68;s:14:"parameterIndex";i:1;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:533:"/**
+ * Streams the PDF to the client.
+ *
+ * The file will open a download dialog by default. The options
+ * parameter controls the output. Accepted options (array keys) are:
+ *
+ * 'compress' = > 1 (=default) or 0:
+ *   Apply content stream compression
+ *
+ * 'Attachment' => 1 (=default) or 0:
+ *   Set the 'Content-Disposition:' HTTP header to 'attachment'
+ *   (thereby causing the browser to open a download dialog)
+ *
+ * @param string $filename the name of the streamed file
+ * @param array $options header options (see above)
+ */";s:9:"startLine";i:917;s:7:"endLine";i:924;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:6:"output";a:20:{s:4:"name";s:6:"output";s:10:"parameters";a:1:{s:7:"options";a:14:{s:4:"name";s:7:"options";s:7:"default";a:2:{s:4:"code";s:2:"[]";s:10:"attributes";a:6:{s:9:"startLine";i:938;s:7:"endLine";i:938;s:13:"startTokenPos";i:4602;s:12:"startFilePos";i:30575;s:11:"endTokenPos";i:4603;s:10:"endFilePos";i:30576;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:938;s:7:"endLine";i:938;s:11:"startColumn";i:28;s:9:"endColumn";i:40;s:14:"parameterIndex";i:0;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:275:"/**
+ * Returns the PDF as a string.
+ *
+ * The options parameter controls the output. Accepted options are:
+ *
+ * 'compress' = > 1 or 0 - apply content stream compression, this is
+ *    on (1) by default
+ *
+ * @param array $options options (see above)
+ *
+ * @return string
+ */";s:9:"startLine";i:938;s:7:"endLine";i:947;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"output_html";a:20:{s:4:"name";s:11:"output_html";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:40:"/**
+ * @return string
+ * @deprecated
+ */";s:9:"startLine";i:953;s:7:"endLine";i:956;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:10:"outputHtml";a:20:{s:4:"name";s:10:"outputHtml";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:80:"/**
+ * Returns the underlying HTML document as a string
+ *
+ * @return string
+ */";s:9:"startLine";i:963;s:7:"endLine";i:966;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:10:"get_option";a:20:{s:4:"name";s:10:"get_option";s:10:"parameters";a:1:{s:3:"key";a:14:{s:4:"name";s:3:"key";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:975;s:7:"endLine";i:975;s:11:"startColumn";i:32;s:9:"endColumn";i:35;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:95:"/**
+ * Get the dompdf option value
+ *
+ * @param string $key
+ * @return mixed
+ * @deprecated
+ */";s:9:"startLine";i:975;s:7:"endLine";i:978;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:10:"set_option";a:20:{s:4:"name";s:10:"set_option";s:10:"parameters";a:2:{s:3:"key";a:14:{s:4:"name";s:3:"key";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:986;s:7:"endLine";i:986;s:11:"startColumn";i:32;s:9:"endColumn";i:35;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:5:"value";a:14:{s:4:"name";s:5:"value";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:986;s:7:"endLine";i:986;s:11:"startColumn";i:38;s:9:"endColumn";i:43;s:14:"parameterIndex";i:1;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:84:"/**
+ * @param string $key
+ * @param mixed $value
+ * @return $this
+ * @deprecated
+ */";s:9:"startLine";i:986;s:7:"endLine";i:992;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"set_options";a:20:{s:4:"name";s:11:"set_options";s:10:"parameters";a:1:{s:7:"options";a:14:{s:4:"name";s:7:"options";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:5:"array";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:999;s:7:"endLine";i:999;s:11:"startColumn";i:33;s:9:"endColumn";i:46;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:64:"/**
+ * @param array $options
+ * @return $this
+ * @deprecated
+ */";s:9:"startLine";i:999;s:7:"endLine";i:1005;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:9:"set_paper";a:20:{s:4:"name";s:9:"set_paper";s:10:"parameters";a:2:{s:4:"size";a:14:{s:4:"name";s:4:"size";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1012;s:7:"endLine";i:1012;s:11:"startColumn";i:31;s:9:"endColumn";i:35;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:11:"orientation";a:14:{s:4:"name";s:11:"orientation";s:7:"default";a:2:{s:4:"code";s:10:""portrait"";s:10:"attributes";a:6:{s:9:"startLine";i:1012;s:7:"endLine";i:1012;s:13:"startTokenPos";i:4835;s:12:"startFilePos";i:32033;s:11:"endTokenPos";i:4835;s:10:"endFilePos";i:32042;}}s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1012;s:7:"endLine";i:1012;s:11:"startColumn";i:38;s:9:"endColumn";i:62;s:14:"parameterIndex";i:1;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:75:"/**
+ * @param string $size
+ * @param string $orientation
+ * @deprecated
+ */";s:9:"startLine";i:1012;s:7:"endLine";i:1015;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:8:"setPaper";a:20:{s:4:"name";s:8:"setPaper";s:10:"parameters";a:2:{s:4:"size";a:14:{s:4:"name";s:4:"size";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1024;s:7:"endLine";i:1024;s:11:"startColumn";i:30;s:9:"endColumn";i:34;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:11:"orientation";a:14:{s:4:"name";s:11:"orientation";s:7:"default";a:2:{s:4:"code";s:10:""portrait"";s:10:"attributes";a:6:{s:9:"startLine";i:1024;s:7:"endLine";i:1024;s:13:"startTokenPos";i:4870;s:12:"startFilePos";i:32414;s:11:"endTokenPos";i:4870;s:10:"endFilePos";i:32423;}}s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1024;s:7:"endLine";i:1024;s:11:"startColumn";i:37;s:9:"endColumn";i:68;s:14:"parameterIndex";i:1;s:10:"isOptional";b:1;}}s:16:"returnsReference";b:0;s:10:"returnType";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:4:"self";s:12:"isIdentifier";b:0;}}s:10:"attributes";a:0:{}s:10:"docComment";s:223:"/**
+ * Sets the paper size & orientation
+ *
+ * @param string|float[] $size 'letter', 'legal', 'A4', etc. {@link Dompdf\Adapter\CPDF::$PAPER_SIZES}
+ * @param string $orientation 'portrait' or 'landscape'
+ * @return $this
+ */";s:9:"startLine";i:1024;s:7:"endLine";i:1037;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:12:"getPaperSize";a:20:{s:4:"name";s:12:"getPaperSize";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:5:"array";s:12:"isIdentifier";b:1;}}s:10:"attributes";a:0:{}s:10:"docComment";s:79:"/**
+ * Gets the paper size
+ *
+ * @return float[] A four-element float array
+ */";s:9:"startLine";i:1044;s:7:"endLine";i:1061;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:19:"getPaperOrientation";a:20:{s:4:"name";s:19:"getPaperOrientation";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"attributes";a:0:{}s:10:"docComment";s:91:"/**
+ * Gets the paper orientation
+ *
+ * @return string Either "portrait" or "landscape"
+ */";s:9:"startLine";i:1068;s:7:"endLine";i:1071;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:7:"setTree";a:20:{s:4:"name";s:7:"setTree";s:10:"parameters";a:1:{s:4:"tree";a:14:{s:4:"name";s:4:"tree";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:22:"Dompdf\Frame\FrameTree";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1077;s:7:"endLine";i:1077;s:11:"startColumn";i:29;s:9:"endColumn";i:43;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:50:"/**
+ * @param FrameTree $tree
+ * @return $this
+ */";s:9:"startLine";i:1077;s:7:"endLine";i:1081;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:8:"get_tree";a:20:{s:4:"name";s:8:"get_tree";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:43:"/**
+ * @return FrameTree
+ * @deprecated
+ */";s:9:"startLine";i:1087;s:7:"endLine";i:1090;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:7:"getTree";a:20:{s:4:"name";s:7:"getTree";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:82:"/**
+ * Returns the underlying {@link FrameTree} object
+ *
+ * @return FrameTree
+ */";s:9:"startLine";i:1097;s:7:"endLine";i:1100;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:12:"set_protocol";a:20:{s:4:"name";s:12:"set_protocol";s:10:"parameters";a:1:{s:8:"protocol";a:14:{s:4:"name";s:8:"protocol";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1107;s:7:"endLine";i:1107;s:11:"startColumn";i:34;s:9:"endColumn";i:42;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:66:"/**
+ * @param string $protocol
+ * @return $this
+ * @deprecated
+ */";s:9:"startLine";i:1107;s:7:"endLine";i:1110;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"setProtocol";a:20:{s:4:"name";s:11:"setProtocol";s:10:"parameters";a:1:{s:8:"protocol";a:14:{s:4:"name";s:8:"protocol";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1119;s:7:"endLine";i:1119;s:11:"startColumn";i:33;s:9:"endColumn";i:48;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:106:"/**
+ * Sets the protocol to use
+ * FIXME validate these
+ *
+ * @param string $protocol
+ * @return $this
+ */";s:9:"startLine";i:1119;s:7:"endLine";i:1123;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:12:"get_protocol";a:20:{s:4:"name";s:12:"get_protocol";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:40:"/**
+ * @return string
+ * @deprecated
+ */";s:9:"startLine";i:1129;s:7:"endLine";i:1132;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"getProtocol";a:20:{s:4:"name";s:11:"getProtocol";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:59:"/**
+ * Returns the protocol in use
+ *
+ * @return string
+ */";s:9:"startLine";i:1139;s:7:"endLine";i:1142;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:8:"set_host";a:20:{s:4:"name";s:8:"set_host";s:10:"parameters";a:1:{s:4:"host";a:14:{s:4:"name";s:4:"host";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1148;s:7:"endLine";i:1148;s:11:"startColumn";i:30;s:9:"endColumn";i:34;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:45:"/**
+ * @param string $host
+ * @deprecated
+ */";s:9:"startLine";i:1148;s:7:"endLine";i:1151;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"setBaseHost";a:20:{s:4:"name";s:11:"setBaseHost";s:10:"parameters";a:1:{s:8:"baseHost";a:14:{s:4:"name";s:8:"baseHost";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1159;s:7:"endLine";i:1159;s:11:"startColumn";i:33;s:9:"endColumn";i:48;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:80:"/**
+ * Sets the base hostname
+ *
+ * @param string $baseHost
+ * @return $this
+ */";s:9:"startLine";i:1159;s:7:"endLine";i:1163;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:8:"get_host";a:20:{s:4:"name";s:8:"get_host";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:40:"/**
+ * @return string
+ * @deprecated
+ */";s:9:"startLine";i:1169;s:7:"endLine";i:1172;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"getBaseHost";a:20:{s:4:"name";s:11:"getBaseHost";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:57:"/**
+ * Returns the base hostname
+ *
+ * @return string
+ */";s:9:"startLine";i:1179;s:7:"endLine";i:1182;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:13:"set_base_path";a:20:{s:4:"name";s:13:"set_base_path";s:10:"parameters";a:1:{s:4:"path";a:14:{s:4:"name";s:4:"path";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1190;s:7:"endLine";i:1190;s:11:"startColumn";i:35;s:9:"endColumn";i:39;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:70:"/**
+ * Sets the base path
+ *
+ * @param string $path
+ * @deprecated
+ */";s:9:"startLine";i:1190;s:7:"endLine";i:1193;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"setBasePath";a:20:{s:4:"name";s:11:"setBasePath";s:10:"parameters";a:1:{s:8:"basePath";a:14:{s:4:"name";s:8:"basePath";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:6:"string";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1201;s:7:"endLine";i:1201;s:11:"startColumn";i:33;s:9:"endColumn";i:48;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:76:"/**
+ * Sets the base path
+ *
+ * @param string $basePath
+ * @return $this
+ */";s:9:"startLine";i:1201;s:7:"endLine";i:1205;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:13:"get_base_path";a:20:{s:4:"name";s:13:"get_base_path";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:40:"/**
+ * @return string
+ * @deprecated
+ */";s:9:"startLine";i:1211;s:7:"endLine";i:1214;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:11:"getBasePath";a:20:{s:4:"name";s:11:"getBasePath";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:53:"/**
+ * Returns the base path
+ *
+ * @return string
+ */";s:9:"startLine";i:1221;s:7:"endLine";i:1224;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:16:"set_default_view";a:20:{s:4:"name";s:16:"set_default_view";s:10:"parameters";a:2:{s:12:"default_view";a:14:{s:4:"name";s:12:"default_view";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1232;s:7:"endLine";i:1232;s:11:"startColumn";i:38;s:9:"endColumn";i:50;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:7:"options";a:14:{s:4:"name";s:7:"options";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1232;s:7:"endLine";i:1232;s:11:"startColumn";i:53;s:9:"endColumn";i:60;s:14:"parameterIndex";i:1;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:140:"/**
+ * @param string $default_view The default document view
+ * @param array $options The view's options
+ * @return $this
+ * @deprecated
+ */";s:9:"startLine";i:1232;s:7:"endLine";i:1235;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"setDefaultView";a:20:{s:4:"name";s:14:"setDefaultView";s:10:"parameters";a:2:{s:11:"defaultView";a:14:{s:4:"name";s:11:"defaultView";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1244;s:7:"endLine";i:1244;s:11:"startColumn";i:36;s:9:"endColumn";i:47;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}s:7:"options";a:14:{s:4:"name";s:7:"options";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1244;s:7:"endLine";i:1244;s:11:"startColumn";i:50;s:9:"endColumn";i:57;s:14:"parameterIndex";i:1;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:152:"/**
+ * Sets the default view
+ *
+ * @param string $defaultView The default document view
+ * @param array $options The view's options
+ * @return $this
+ */";s:9:"startLine";i:1244;s:7:"endLine";i:1249;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:16:"set_http_context";a:20:{s:4:"name";s:16:"set_http_context";s:10:"parameters";a:1:{s:12:"http_context";a:14:{s:4:"name";s:12:"http_context";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1256;s:7:"endLine";i:1256;s:11:"startColumn";i:38;s:9:"endColumn";i:50;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:72:"/**
+ * @param resource $http_context
+ * @return $this
+ * @deprecated
+ */";s:9:"startLine";i:1256;s:7:"endLine";i:1259;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"setHttpContext";a:20:{s:4:"name";s:14:"setHttpContext";s:10:"parameters";a:1:{s:11:"httpContext";a:14:{s:4:"name";s:11:"httpContext";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1267;s:7:"endLine";i:1267;s:11:"startColumn";i:36;s:9:"endColumn";i:47;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:90:"/**
+ * Sets the HTTP context
+ *
+ * @param resource|array $httpContext
+ * @return $this
+ */";s:9:"startLine";i:1267;s:7:"endLine";i:1271;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:16:"get_http_context";a:20:{s:4:"name";s:16:"get_http_context";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:42:"/**
+ * @return resource
+ * @deprecated
+ */";s:9:"startLine";i:1277;s:7:"endLine";i:1280;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"getHttpContext";a:20:{s:4:"name";s:14:"getHttpContext";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:58:"/**
+ * Returns the HTTP context
+ *
+ * @return resource
+ */";s:9:"startLine";i:1287;s:7:"endLine";i:1290;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:9:"setCanvas";a:20:{s:4:"name";s:9:"setCanvas";s:10:"parameters";a:1:{s:6:"canvas";a:14:{s:4:"name";s:6:"canvas";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:13:"Dompdf\Canvas";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1301;s:7:"endLine";i:1301;s:11:"startColumn";i:31;s:9:"endColumn";i:44;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:240:"/**
+ * Set a custom `Canvas` instance to render the document to.
+ *
+ * Be aware that the instance will be replaced on render if the document
+ * defines a paper size different from the canvas.
+ *
+ * @param Canvas $canvas
+ * @return $this
+ */";s:9:"startLine";i:1301;s:7:"endLine";i:1309;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:10:"get_canvas";a:20:{s:4:"name";s:10:"get_canvas";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:40:"/**
+ * @return Canvas
+ * @deprecated
+ */";s:9:"startLine";i:1315;s:7:"endLine";i:1318;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:9:"getCanvas";a:20:{s:4:"name";s:9:"getCanvas";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:115:"/**
+ * Return the underlying Canvas instance (e.g. Dompdf\Adapter\CPDF, Dompdf\Adapter\GD)
+ *
+ * @return Canvas
+ */";s:9:"startLine";i:1325;s:7:"endLine";i:1328;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:6:"setCss";a:20:{s:4:"name";s:6:"setCss";s:10:"parameters";a:1:{s:3:"css";a:14:{s:4:"name";s:3:"css";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:21:"Dompdf\Css\Stylesheet";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1334;s:7:"endLine";i:1334;s:11:"startColumn";i:28;s:9:"endColumn";i:42;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:50:"/**
+ * @param Stylesheet $css
+ * @return $this
+ */";s:9:"startLine";i:1334;s:7:"endLine";i:1338;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:7:"get_css";a:20:{s:4:"name";s:7:"get_css";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:44:"/**
+ * @return Stylesheet
+ * @deprecated
+ */";s:9:"startLine";i:1344;s:7:"endLine";i:1347;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:6:"getCss";a:20:{s:4:"name";s:6:"getCss";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:58:"/**
+ * Returns the stylesheet
+ *
+ * @return Stylesheet
+ */";s:9:"startLine";i:1354;s:7:"endLine";i:1357;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:6:"setDom";a:20:{s:4:"name";s:6:"setDom";s:10:"parameters";a:1:{s:3:"dom";a:14:{s:4:"name";s:3:"dom";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:11:"DOMDocument";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1363;s:7:"endLine";i:1363;s:11:"startColumn";i:28;s:9:"endColumn";i:43;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:51:"/**
+ * @param DOMDocument $dom
+ * @return $this
+ */";s:9:"startLine";i:1363;s:7:"endLine";i:1367;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:7:"get_dom";a:20:{s:4:"name";s:7:"get_dom";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:45:"/**
+ * @return DOMDocument
+ * @deprecated
+ */";s:9:"startLine";i:1373;s:7:"endLine";i:1376;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:6:"getDom";a:20:{s:4:"name";s:6:"getDom";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:30:"/**
+ * @return DOMDocument
+ */";s:9:"startLine";i:1381;s:7:"endLine";i:1384;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:10:"setOptions";a:20:{s:4:"name";s:10:"setOptions";s:10:"parameters";a:1:{s:7:"options";a:14:{s:4:"name";s:7:"options";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:14:"Dompdf\Options";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1390;s:7:"endLine";i:1390;s:11:"startColumn";i:32;s:9:"endColumn";i:47;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:51:"/**
+ * @param Options $options
+ * @return $this
+ */";s:9:"startLine";i:1390;s:7:"endLine";i:1412;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:10:"getOptions";a:20:{s:4:"name";s:10:"getOptions";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:26:"/**
+ * @return Options
+ */";s:9:"startLine";i:1417;s:7:"endLine";i:1420;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:13:"get_callbacks";a:20:{s:4:"name";s:13:"get_callbacks";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:39:"/**
+ * @return array
+ * @deprecated
+ */";s:9:"startLine";i:1426;s:7:"endLine";i:1429;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:12:"getCallbacks";a:20:{s:4:"name";s:12:"getCallbacks";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:58:"/**
+ * Returns the callbacks array
+ *
+ * @return array
+ */";s:9:"startLine";i:1436;s:7:"endLine";i:1439;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:13:"set_callbacks";a:20:{s:4:"name";s:13:"set_callbacks";s:10:"parameters";a:1:{s:9:"callbacks";a:14:{s:4:"name";s:9:"callbacks";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1446;s:7:"endLine";i:1446;s:11:"startColumn";i:35;s:9:"endColumn";i:44;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:94:"/**
+ * @param array $callbacks the set of callbacks to set
+ * @return $this
+ * @deprecated
+ */";s:9:"startLine";i:1446;s:7:"endLine";i:1449;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:12:"setCallbacks";a:20:{s:4:"name";s:12:"setCallbacks";s:10:"parameters";a:1:{s:9:"callbacks";a:14:{s:4:"name";s:9:"callbacks";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:5:"array";s:12:"isIdentifier";b:1;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1473;s:7:"endLine";i:1473;s:11:"startColumn";i:34;s:9:"endColumn";i:49;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:4:"self";s:12:"isIdentifier";b:0;}}s:10:"attributes";a:0:{}s:10:"docComment";s:1003:"/**
+ * Define callbacks that allow modifying the document during render.
+ *
+ * The callbacks array should contain arrays with `event` set to a callback
+ * event name and `f` set to a function or any other callable.
+ *
+ * The available callback events are:
+ * * `begin_page_reflow`: called before page reflow
+ * * `begin_frame`: called before a frame is rendered
+ * * `end_frame`: called after frame rendering is complete
+ * * `begin_page_render`: called before a page is rendered
+ * * `end_page_render`: called after page rendering is complete
+ * * `end_document`: called for every page after rendering is complete
+ *
+ * The function `f` receives three arguments `Frame $frame`, `Canvas $canvas`,
+ * and `FontMetrics $fontMetrics` for all events but `end_document`. For
+ * `end_document`, the function receives four arguments `int $pageNumber`,
+ * `int $pageCount`, `Canvas $canvas`, and `FontMetrics $fontMetrics` instead.
+ *
+ * @param array $callbacks The set of callbacks to set.
+ * @return $this
+ */";s:9:"startLine";i:1473;s:7:"endLine";i:1488;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"get_quirksmode";a:20:{s:4:"name";s:14:"get_quirksmode";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:41:"/**
+ * @return boolean
+ * @deprecated
+ */";s:9:"startLine";i:1494;s:7:"endLine";i:1497;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:13:"getQuirksmode";a:20:{s:4:"name";s:13:"getQuirksmode";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:82:"/**
+ * Get the quirks mode
+ *
+ * @return boolean true if quirks mode is active
+ */";s:9:"startLine";i:1504;s:7:"endLine";i:1507;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"setFontMetrics";a:20:{s:4:"name";s:14:"setFontMetrics";s:10:"parameters";a:1:{s:11:"fontMetrics";a:14:{s:4:"name";s:11:"fontMetrics";s:7:"default";N;s:4:"type";a:2:{s:5:"class";s:55:"PHPStan\BetterReflection\Reflection\ReflectionNamedType";s:4:"data";a:2:{s:4:"name";s:18:"Dompdf\FontMetrics";s:12:"isIdentifier";b:0;}}s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1513;s:7:"endLine";i:1513;s:11:"startColumn";i:36;s:9:"endColumn";i:59;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:59:"/**
+ * @param FontMetrics $fontMetrics
+ * @return $this
+ */";s:9:"startLine";i:1513;s:7:"endLine";i:1517;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:14:"getFontMetrics";a:20:{s:4:"name";s:14:"getFontMetrics";s:10:"parameters";a:0:{}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:30:"/**
+ * @return FontMetrics
+ */";s:9:"startLine";i:1522;s:7:"endLine";i:1525;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}s:5:"__get";a:20:{s:4:"name";s:5:"__get";s:10:"parameters";a:1:{s:4:"prop";a:14:{s:4:"name";s:4:"prop";s:7:"default";N;s:4:"type";N;s:10:"isVariadic";b:0;s:5:"byRef";b:0;s:10:"isPromoted";b:0;s:10:"docComment";N;s:10:"attributes";a:0:{}s:9:"startLine";i:1538;s:7:"endLine";i:1538;s:11:"startColumn";i:20;s:9:"endColumn";i:24;s:14:"parameterIndex";i:0;s:10:"isOptional";b:0;}}s:16:"returnsReference";b:0;s:10:"returnType";N;s:10:"attributes";a:0:{}s:10:"docComment";s:261:"/**
+ * PHP5 overloaded getter
+ * Along with {@link Dompdf::__set()} __get() provides access to all
+ * properties directly.  Typically __get() is not called directly outside
+ * of this class.
+ *
+ * @param string $prop
+ *
+ * @throws Exception
+ * @return mixed
+ */";s:9:"startLine";i:1538;s:7:"endLine";i:1546;s:11:"startColumn";i:5;s:9:"endColumn";i:5;s:10:"couldThrow";b:0;s:9:"isClosure";b:0;s:11:"isGenerator";b:0;s:10:"isVariadic";b:0;s:9:"modifiers";i:1;s:9:"namespace";s:6:"Dompdf";s:18:"declaringClassName";s:13:"Dompdf\Dompdf";s:21:"implementingClassName";s:13:"Dompdf\Dompdf";s:16:"currentClassName";s:13:"Dompdf\Dompdf";s:9:"aliasName";N;}}s:10:"traitsData";a:4:{s:7:"aliases";a:0:{}s:9:"modifiers";a:0:{}s:11:"precedences";a:0:{}s:6:"hashes";a:0:{}}}}

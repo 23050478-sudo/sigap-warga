@@ -1,0 +1,2961 @@
+﻿[
+    {
+        "key":  "59f436f2-6547-411e-b187-f1df1c9e30f6",
+        "rule":  "php:S3923",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:app/Http/Requests/SaveCitizenRequest.php",
+        "project":  "sigap-warga",
+        "line":  38,
+        "hash":  "c5d9f4630cb43ff75576027c239d24cc",
+        "textRange":  {
+                          "startLine":  38,
+                          "endLine":  38,
+                          "startOffset":  33,
+                          "endOffset":  69
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Remove this conditional structure or edit its code blocks so that they\u0027re not all the same.",
+        "effort":  "15min",
+        "debt":  "15min",
+        "author":  "",
+        "tags":  [
+
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CLEAR",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "99bf7cd7-24de-4eab-8066-26b91575fe50",
+        "rule":  "Web:S6843",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/analytics/village.blade.php",
+        "project":  "sigap-warga",
+        "line":  23,
+        "hash":  "472ba7ef730806badd3fe4ec7adaf08d",
+        "textRange":  {
+                          "startLine":  23,
+                          "endLine":  23,
+                          "startOffset":  195,
+                          "endOffset":  262
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Interactive elements should not be assigned non-interactive roles.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "MAINTAINABILITY",
+                            "severity":  "LOW"
+                        },
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "48257777-c50d-4192-ab5e-6899beab660f",
+        "rule":  "Web:S6843",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/analytics/village.blade.php",
+        "project":  "sigap-warga",
+        "line":  31,
+        "hash":  "472ba7ef730806badd3fe4ec7adaf08d",
+        "textRange":  {
+                          "startLine":  31,
+                          "endLine":  31,
+                          "startOffset":  199,
+                          "endOffset":  266
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Interactive elements should not be assigned non-interactive roles.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "MAINTAINABILITY",
+                            "severity":  "LOW"
+                        },
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "9eaf4b16-f225-422f-a262-3e87247d16ab",
+        "rule":  "Web:S9379",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/auth/login.blade.php",
+        "project":  "sigap-warga",
+        "line":  19,
+        "hash":  "cdc25cdd05ee25c9ea83a53a4aa750dd",
+        "textRange":  {
+                          "startLine":  19,
+                          "endLine":  28,
+                          "startOffset":  24,
+                          "endOffset":  25
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Remove this \"autofocus\" attribute, as it can reduce usability and accessibility for users.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "MAINTAINABILITY",
+                            "severity":  "LOW"
+                        },
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "839c8517-76b0-417e-8df1-9c17ef3cc217",
+        "rule":  "Web:S6843",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/dashboard.blade.php",
+        "project":  "sigap-warga",
+        "line":  119,
+        "hash":  "88e09037fda5cf35728cb4b4f5bcae2c",
+        "textRange":  {
+                          "startLine":  119,
+                          "endLine":  119,
+                          "startOffset":  36,
+                          "endOffset":  125
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Interactive elements should not be assigned non-interactive roles.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "MAINTAINABILITY",
+                            "severity":  "LOW"
+                        },
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "ac967652-6cd9-4aff-bbb7-1174d726524f",
+        "rule":  "Web:S6843",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/dashboard.blade.php",
+        "project":  "sigap-warga",
+        "line":  130,
+        "hash":  "d89d4a05c17b2d1b7d9f3b94115b0e70",
+        "textRange":  {
+                          "startLine":  130,
+                          "endLine":  130,
+                          "startOffset":  36,
+                          "endOffset":  124
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Interactive elements should not be assigned non-interactive roles.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "MAINTAINABILITY",
+                            "severity":  "LOW"
+                        },
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "ab98152c-9d58-4855-8f15-9a2e568fd307",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  10,
+        "hash":  "b0ca9588250234e4696b2d5a5ed98628",
+        "textRange":  {
+                          "startLine":  10,
+                          "endLine":  10,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "c228734d-32b1-47ae-82b2-a01383962092",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  10,
+        "hash":  "b0ca9588250234e4696b2d5a5ed98628",
+        "textRange":  {
+                          "startLine":  10,
+                          "endLine":  10,
+                          "startOffset":  90,
+                          "endOffset":  208
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "4b133a07-a157-4224-bdda-7d4d544bf74e",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  11,
+        "hash":  "6cb86a3df316927f5ede946018470837",
+        "textRange":  {
+                          "startLine":  11,
+                          "endLine":  11,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "9918e403-6ba8-40dc-8c37-a8c7d10b8a23",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  11,
+        "hash":  "6cb86a3df316927f5ede946018470837",
+        "textRange":  {
+                          "startLine":  11,
+                          "endLine":  11,
+                          "startOffset":  87,
+                          "endOffset":  161
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "0ee892c0-4ba7-489c-8a3b-02d0e259f9de",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  12,
+        "hash":  "a4f0ad1798ae754c1f858bd208204f2c",
+        "textRange":  {
+                          "startLine":  12,
+                          "endLine":  12,
+                          "startOffset":  89,
+                          "endOffset":  167
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "4acc7289-4bd1-4a33-a2b5-9807b0d7ad40",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  12,
+        "hash":  "a4f0ad1798ae754c1f858bd208204f2c",
+        "textRange":  {
+                          "startLine":  12,
+                          "endLine":  12,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "34b495c7-3d63-4a31-a2a3-47e3f18b67bc",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  13,
+        "hash":  "3a6e85051a09633d28e4e107ca70c370",
+        "textRange":  {
+                          "startLine":  13,
+                          "endLine":  13,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "dd0a841f-3aa2-40f0-b63d-2e814e867d86",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  13,
+        "hash":  "3a6e85051a09633d28e4e107ca70c370",
+        "textRange":  {
+                          "startLine":  13,
+                          "endLine":  13,
+                          "startOffset":  88,
+                          "endOffset":  143
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "50e9abfc-640b-44a5-9e44-6c96da53c91f",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  14,
+        "hash":  "c61f34bc163e0f635801f384dc140e88",
+        "textRange":  {
+                          "startLine":  14,
+                          "endLine":  14,
+                          "startOffset":  95,
+                          "endOffset":  142
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "d81ee7bc-97b9-4965-95fe-6dd2f7ce1301",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  14,
+        "hash":  "c61f34bc163e0f635801f384dc140e88",
+        "textRange":  {
+                          "startLine":  14,
+                          "endLine":  14,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "121b0de9-13fe-4439-bb45-7078682884f4",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  16,
+        "hash":  "ed1c2be39da646a55541dc076c1c4388",
+        "textRange":  {
+                          "startLine":  16,
+                          "endLine":  16,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "74f0f6e0-c21b-4fc9-9a61-3a2fd3bb8fc2",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  16,
+        "hash":  "ed1c2be39da646a55541dc076c1c4388",
+        "textRange":  {
+                          "startLine":  16,
+                          "endLine":  16,
+                          "startOffset":  99,
+                          "endOffset":  172
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "3d1d432d-f168-4bc6-9249-49d965e62e19",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  17,
+        "hash":  "59e1b61fa4794d76576ae60aa2884ec2",
+        "textRange":  {
+                          "startLine":  17,
+                          "endLine":  17,
+                          "startOffset":  102,
+                          "endOffset":  178
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "799c8cdf-b4c6-42da-a4af-123bf77521f5",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_fields.blade.php",
+        "project":  "sigap-warga",
+        "line":  17,
+        "hash":  "59e1b61fa4794d76576ae60aa2884ec2",
+        "textRange":  {
+                          "startLine":  17,
+                          "endLine":  17,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "1a73853a-4639-4b35-8326-01844a0fba8a",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  11,
+        "hash":  "0e8f78afd9e9689451389e346b8df264",
+        "textRange":  {
+                          "startLine":  11,
+                          "endLine":  11,
+                          "startOffset":  90,
+                          "endOffset":  214
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "f1983c48-2bb6-4300-93dc-8cb58ae30d47",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  11,
+        "hash":  "0e8f78afd9e9689451389e346b8df264",
+        "textRange":  {
+                          "startLine":  11,
+                          "endLine":  11,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "14c63ada-8ced-49c5-8ec7-4452feced397",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  12,
+        "hash":  "64e8444570521d631fdd244c3f891b06",
+        "textRange":  {
+                          "startLine":  12,
+                          "endLine":  12,
+                          "startOffset":  87,
+                          "endOffset":  167
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "1bde1a53-cb42-491b-968d-3e8a1ad18e47",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  12,
+        "hash":  "64e8444570521d631fdd244c3f891b06",
+        "textRange":  {
+                          "startLine":  12,
+                          "endLine":  12,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "b2554060-112f-4510-9f97-0f5cbc8c5fd1",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  13,
+        "hash":  "8dfc08148b5e4c8ab6f1b7ef42649d38",
+        "textRange":  {
+                          "startLine":  13,
+                          "endLine":  13,
+                          "startOffset":  89,
+                          "endOffset":  173
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "dc5e3d9c-4834-4add-bbd2-14535fe11e05",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  13,
+        "hash":  "8dfc08148b5e4c8ab6f1b7ef42649d38",
+        "textRange":  {
+                          "startLine":  13,
+                          "endLine":  13,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "62445e7b-d6ac-4f32-b67f-f2baba43da50",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  14,
+        "hash":  "12033912b1f0d972b88d5a797d85ba39",
+        "textRange":  {
+                          "startLine":  14,
+                          "endLine":  14,
+                          "startOffset":  92,
+                          "endOffset":  150
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "cbf456ea-ee3e-47d1-b38d-57d7d1662127",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  14,
+        "hash":  "12033912b1f0d972b88d5a797d85ba39",
+        "textRange":  {
+                          "startLine":  14,
+                          "endLine":  14,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "2eacb694-c9d6-43af-af8f-a383f0260610",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  15,
+        "hash":  "babc89ccd8f0a1225bfd5d64b3c0687e",
+        "textRange":  {
+                          "startLine":  15,
+                          "endLine":  15,
+                          "startOffset":  93,
+                          "endOffset":  180
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "5363c110-412c-4f45-a746-b39a723f4993",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  15,
+        "hash":  "babc89ccd8f0a1225bfd5d64b3c0687e",
+        "textRange":  {
+                          "startLine":  15,
+                          "endLine":  15,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "94fd26ab-c178-4674-aa24-89c16d1f2563",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  16,
+        "hash":  "6dedfbbe8b93fd2be22ba292e9142068",
+        "textRange":  {
+                          "startLine":  16,
+                          "endLine":  16,
+                          "startOffset":  48,
+                          "endOffset":  74
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "e7b1be42-eed9-4cb9-8ae5-eb9b5c083c01",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_requirements.blade.php",
+        "project":  "sigap-warga",
+        "line":  16,
+        "hash":  "6dedfbbe8b93fd2be22ba292e9142068",
+        "textRange":  {
+                          "startLine":  16,
+                          "endLine":  16,
+                          "startOffset":  100,
+                          "endOffset":  176
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "9702dce1-6f73-4e75-8a0d-b5529bf9ea25",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  10,
+        "hash":  "5fae65502d7d010d4801266064f198bb",
+        "textRange":  {
+                          "startLine":  10,
+                          "endLine":  10,
+                          "startOffset":  90,
+                          "endOffset":  207
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "a33e06e2-3494-4cfa-948a-6773cc6d3ed2",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  10,
+        "hash":  "5fae65502d7d010d4801266064f198bb",
+        "textRange":  {
+                          "startLine":  10,
+                          "endLine":  10,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "0977e6eb-3e67-4bb3-adc7-99a204c88dac",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  11,
+        "hash":  "cf567a7c71eaef02bb70619bdcc7e388",
+        "textRange":  {
+                          "startLine":  11,
+                          "endLine":  11,
+                          "startOffset":  90,
+                          "endOffset":  141
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "e4d90c43-96d9-452c-b06c-3dc60f72ac21",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  11,
+        "hash":  "cf567a7c71eaef02bb70619bdcc7e388",
+        "textRange":  {
+                          "startLine":  11,
+                          "endLine":  11,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "27e4ae56-4f13-4cb8-838f-80b372b926d3",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  12,
+        "hash":  "c4d84938bae1024725e75ca2852a38aa",
+        "textRange":  {
+                          "startLine":  12,
+                          "endLine":  12,
+                          "startOffset":  89,
+                          "endOffset":  145
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "30f83934-5cd8-44e9-8c21-4ae3eed88076",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  12,
+        "hash":  "c4d84938bae1024725e75ca2852a38aa",
+        "textRange":  {
+                          "startLine":  12,
+                          "endLine":  12,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "41945d6b-a993-41e3-acce-a070a568d676",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  13,
+        "hash":  "0d3083c95155de719eb551853e6f5898",
+        "textRange":  {
+                          "startLine":  13,
+                          "endLine":  13,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "81c28968-62e6-43a2-a883-2dd8bf4d3ac4",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  13,
+        "hash":  "0d3083c95155de719eb551853e6f5898",
+        "textRange":  {
+                          "startLine":  13,
+                          "endLine":  13,
+                          "startOffset":  95,
+                          "endOffset":  147
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "3ccbdfb3-aabe-4493-afd3-69d8d2a42152",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  14,
+        "hash":  "784a674b725d1f175dcf2ba834cc7324",
+        "textRange":  {
+                          "startLine":  14,
+                          "endLine":  14,
+                          "startOffset":  50,
+                          "endOffset":  76
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "93772dcf-89af-4656-98d6-bd2dde37cfb5",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/kelurahan/letter-types/versions/_workflow.blade.php",
+        "project":  "sigap-warga",
+        "line":  14,
+        "hash":  "784a674b725d1f175dcf2ba834cc7324",
+        "textRange":  {
+                          "startLine":  14,
+                          "endLine":  14,
+                          "startOffset":  102,
+                          "endOffset":  178
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "0cc6784b-d25e-4df4-8907-a5dd82eebd50",
+        "rule":  "Web:S5254",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/letters/pdf.blade.php",
+        "project":  "sigap-warga",
+        "line":  2,
+        "hash":  "166248a6129a1e4370d20adc2d4c23f3",
+        "textRange":  {
+                          "startLine":  2,
+                          "endLine":  2,
+                          "startOffset":  0,
+                          "endOffset":  6
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add \"lang\" and/or \"xml:lang\" attributes to the \"\u003chtml\u003e\" or \"\u003cbody\u003e\" element",
+        "effort":  "2min",
+        "debt":  "2min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "COMPLETE",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "062068d0-a98d-41c5-a691-0c202c57b3f9",
+        "rule":  "Web:PageWithoutTitleCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/letters/pdf.blade.php",
+        "project":  "sigap-warga",
+        "line":  3,
+        "hash":  "babd0daf38a8ba8a6c33c4d1d354eb56",
+        "textRange":  {
+                          "startLine":  3,
+                          "endLine":  3,
+                          "startOffset":  0,
+                          "endOffset":  6
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add a \u003ctitle\u003e tag to this page.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "user-experience"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "2a3122a1-98c1-4b70-a022-1a0890055131",
+        "rule":  "Web:S5256",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/letters/pdf.blade.php",
+        "project":  "sigap-warga",
+        "line":  169,
+        "hash":  "4d528fe97cf2252d184a255b66e71252",
+        "textRange":  {
+                          "startLine":  169,
+                          "endLine":  169,
+                          "startOffset":  4,
+                          "endOffset":  24
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add \"\u003cth\u003e\" headers to this \"\u003ctable\u003e\".",
+        "effort":  "2min",
+        "debt":  "2min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "COMPLETE",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "c25458fd-15f4-47e9-9346-bb1e92af0914",
+        "rule":  "Web:S5256",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/letters/pdf.blade.php",
+        "project":  "sigap-warga",
+        "line":  220,
+        "hash":  "4d528fe97cf2252d184a255b66e71252",
+        "textRange":  {
+                          "startLine":  220,
+                          "endLine":  220,
+                          "startOffset":  8,
+                          "endOffset":  28
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add \"\u003cth\u003e\" headers to this \"\u003ctable\u003e\".",
+        "effort":  "2min",
+        "debt":  "2min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "COMPLETE",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "5328c8bc-e3e0-44e8-af3d-ba7017d9abcc",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/posyandu/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  39,
+        "hash":  "e94d3e8bb40d44d12033dc12a16df282",
+        "textRange":  {
+                          "startLine":  39,
+                          "endLine":  39,
+                          "startOffset":  38,
+                          "endOffset":  99
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "a66e44ae-235d-4fa2-a64b-6d375bb22c28",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/posyandu/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  40,
+        "hash":  "95fba6ec97b667dd1392fc901d29d829",
+        "textRange":  {
+                          "startLine":  40,
+                          "endLine":  40,
+                          "startOffset":  63,
+                          "endOffset":  169
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "42e39b1b-68e2-4530-8619-bd36ea3f64f5",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  68,
+        "hash":  "c896ffba54f44ba342e40eafc82b1905",
+        "textRange":  {
+                          "startLine":  68,
+                          "endLine":  68,
+                          "startOffset":  46,
+                          "endOffset":  72
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "8a8e1bcd-72ee-4b77-b210-8a3c03b31731",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  68,
+        "hash":  "c896ffba54f44ba342e40eafc82b1905",
+        "textRange":  {
+                          "startLine":  68,
+                          "endLine":  68,
+                          "startOffset":  84,
+                          "endOffset":  162
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "93c8a72a-e249-476a-9fd8-92ae2e6894b1",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  69,
+        "hash":  "857efac05ae6e7cc40d88d75396b156f",
+        "textRange":  {
+                          "startLine":  69,
+                          "endLine":  69,
+                          "startOffset":  46,
+                          "endOffset":  72
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "c60a3e10-f0b6-45ae-a2e9-fce9e979255b",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  69,
+        "hash":  "857efac05ae6e7cc40d88d75396b156f",
+        "textRange":  {
+                          "startLine":  69,
+                          "endLine":  69,
+                          "startOffset":  85,
+                          "endOffset":  178
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "d3baf310-f715-4833-8a03-c56178679c87",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  83,
+        "hash":  "4ab441b196f81ca7e192cfc75ad577a0",
+        "textRange":  {
+                          "startLine":  83,
+                          "endLine":  83,
+                          "startOffset":  103,
+                          "endOffset":  216
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "e79f00a3-ec05-4f99-be65-6973eb999e63",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  83,
+        "hash":  "4ab441b196f81ca7e192cfc75ad577a0",
+        "textRange":  {
+                          "startLine":  83,
+                          "endLine":  83,
+                          "startOffset":  50,
+                          "endOffset":  82
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "7a99f69e-f7a6-4b2c-a74c-801fd62b25f5",
+        "rule":  "Web:S6853",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  84,
+        "hash":  "22da5f0f57d718d8910b956622e5f928",
+        "textRange":  {
+                          "startLine":  84,
+                          "endLine":  84,
+                          "startOffset":  50,
+                          "endOffset":  82
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "A form label must be associated with a control and have accessible text.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "CODE_SMELL",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "LOGICAL",
+        "cleanCodeAttributeCategory":  "INTENTIONAL",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    },
+    {
+        "key":  "944fd4d4-c4a3-4fc2-9f86-f220537d1e07",
+        "rule":  "Web:InputWithoutLabelCheck",
+        "severity":  "MAJOR",
+        "component":  "sigap-warga:resources/views/rw/rts/officers/index.blade.php",
+        "project":  "sigap-warga",
+        "line":  84,
+        "hash":  "22da5f0f57d718d8910b956622e5f928",
+        "textRange":  {
+                          "startLine":  84,
+                          "endLine":  84,
+                          "startOffset":  109,
+                          "endOffset":  235
+                      },
+        "flows":  [
+
+                  ],
+        "status":  "OPEN",
+        "message":  "Add an \"id\" attribute to this input field and associate it with a label.",
+        "effort":  "5min",
+        "debt":  "5min",
+        "author":  "",
+        "tags":  [
+                     "accessibility",
+                     "wcag2-a"
+                 ],
+        "creationDate":  "2026-11-25T08:30:02+0700",
+        "updateDate":  "2026-11-25T08:30:02+0700",
+        "type":  "BUG",
+        "scope":  "MAIN",
+        "quickFixAvailable":  false,
+        "messageFormattings":  [
+
+                               ],
+        "codeVariants":  [
+
+                         ],
+        "cleanCodeAttribute":  "CONVENTIONAL",
+        "cleanCodeAttributeCategory":  "CONSISTENT",
+        "impacts":  [
+                        {
+                            "softwareQuality":  "RELIABILITY",
+                            "severity":  "MEDIUM"
+                        }
+                    ],
+        "issueStatus":  "OPEN",
+        "prioritizedRule":  false,
+        "fromSonarQubeUpdate":  false,
+        "internalTags":  [
+
+                         ],
+        "linkedTicketStatus":  "NOT_LINKED"
+    }
+]
