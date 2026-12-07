@@ -25,6 +25,9 @@ return Application::configure(basePath: dirname(__DIR__))
         SetupLocalPilotRegion::class,
     ])
     ->withMiddleware(function (Middleware $middleware): void {
+        // Percayai proxy hosting agar Laravel tahu request aslinya HTTPS
+        $middleware->trustProxies(at: '*');
+
         $middleware->append(AddSecurityHeaders::class);
 
         $middleware->validateCsrfTokens(except: [
